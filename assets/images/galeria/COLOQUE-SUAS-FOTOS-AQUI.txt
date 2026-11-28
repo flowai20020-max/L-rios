@@ -1,0 +1,10 @@
+GALERIA DE LEMBRANÇAS
+
+Coloque aqui as fotografias escolhidas para o site (JPG, PNG ou WebP).
+Depois, abra assets/js/gallery.js e adicione cada arquivo à lista window.LIRIOS_GALLERY.
+
+Exemplo:
+{ src: "assets/images/galeria/foto-01.webp", alt: "Uma lembrança nossa", caption: "" }
+
+A galeria aparece automaticamente quando existir pelo menos uma foto configurada.
+As imagens incluídas no pacote permanecem locais e não são enviadas a terceiros.
