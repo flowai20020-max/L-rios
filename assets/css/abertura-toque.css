@@ -1,0 +1,41 @@
+
+/* Instrução discreta da abertura */
+.opening {
+  position: relative;
+}
+
+.opening-hint {
+  position: absolute !important;
+  left: 50% !important;
+  bottom: calc(9vh + env(safe-area-inset-bottom)) !important;
+  transform: translateX(-50%) !important;
+  display: block !important;
+  width: max-content !important;
+  max-width: 90% !important;
+  margin: 0 !important;
+  padding: 5px 8px !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: rgba(239, 233, 216, .88) !important;
+  font: italic 0.95rem Georgia, serif !important;
+  letter-spacing: .015em !important;
+  line-height: 1.4 !important;
+  text-align: center !important;
+  text-transform: none !important;
+  text-shadow: 0 2px 9px rgba(0,0,0,.85) !important;
+  pointer-events: none !important;
+  animation: none !important;
+}
+
+.opening-hint::before,
+.opening-hint::after {
+  content: none !important;
+}
+
+@media (max-height: 700px) {
+  .opening-hint {
+    bottom: calc(7vh + env(safe-area-inset-bottom)) !important;
+  }
+}

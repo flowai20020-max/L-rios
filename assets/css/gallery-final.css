@@ -1,0 +1,102 @@
+
+/* Acabamento final da galeria — Entre Lírios */
+.lirios-gallery-final {
+  --gallery-gold: rgba(207, 187, 143, .58);
+  --gallery-ivory: #eee9d9;
+  --gallery-muted: rgba(231, 226, 210, .82);
+}
+
+.lirios-gallery-final .lirios-final-card {
+  box-sizing: border-box !important;
+  flex: 0 0 min(92%, 540px) !important;
+  width: min(92%, 540px) !important;
+  max-width: 540px !important;
+  padding: clamp(10px, 2.2vw, 14px) !important;
+  border: 1px solid var(--gallery-gold) !important;
+  border-radius: 20px !important;
+  background: linear-gradient(145deg, #18291e 0%, #0b1711 100%) !important;
+  box-shadow:
+    0 18px 42px rgba(0, 0, 0, .34),
+    inset 0 1px 0 rgba(246, 241, 223, .10),
+    inset 0 0 0 1px rgba(207, 187, 143, .07) !important;
+  overflow: hidden !important;
+  transform: none;
+}
+
+.lirios-gallery-final .lirios-final-image {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  max-height: 610px !important;
+  aspect-ratio: 4 / 5;
+  object-fit: cover !important;
+  border: 1px solid rgba(221, 211, 181, .42) !important;
+  border-radius: 11px !important;
+  filter: none !important;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, .20);
+}
+
+.lirios-gallery-final .lirios-final-caption {
+  position: static !important;
+  inset: auto !important;
+  display: block !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 13px 9px 5px !important;
+  color: var(--gallery-muted) !important;
+  background: none !important;
+  font: italic 1rem/1.55 Georgia, "Times New Roman", serif !important;
+  text-align: center !important;
+  text-shadow: none !important;
+}
+
+.lirios-gallery-final .lirios-card-counter {
+  display: none !important;
+  visibility: hidden !important;
+}
+
+.lirios-gallery-final .lirios-final-track {
+  gap: clamp(14px, 3vw, 20px) !important;
+  align-items: stretch;
+}
+
+.lirios-gallery-final .lirios-final-viewport {
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
+}
+
+.lirios-gallery-final .lirios-final-viewport::-webkit-scrollbar {
+  display: none;
+}
+
+.lirios-gallery-final .lirios-final-control {
+  border: 1px solid rgba(207, 187, 143, .48) !important;
+  background: rgba(15, 29, 20, .88) !important;
+  color: var(--gallery-ivory) !important;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, .2);
+}
+
+.lirios-gallery-final .lirios-final-control:focus-visible {
+  outline: 2px solid rgba(220, 201, 158, .85);
+  outline-offset: 3px;
+}
+
+@media (max-width: 430px) {
+  .lirios-gallery-final .lirios-final-card {
+    flex-basis: 94% !important;
+    width: 94% !important;
+    padding: 9px !important;
+    border-radius: 17px !important;
+  }
+
+  .lirios-gallery-final .lirios-final-image {
+    border-radius: 9px !important;
+    max-height: 590px !important;
+  }
+
+  .lirios-gallery-final .lirios-final-caption {
+    padding: 11px 6px 4px !important;
+    font-size: .96rem !important;
+  }
+}
